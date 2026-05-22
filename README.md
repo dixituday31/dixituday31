@@ -1,10 +1,10 @@
 <!-- Header -->
 <!-- Header -->
-![header](https://capsule-render.vercel.app/api?type=blur&height=300&color=gradient&text=Ujjawal%20Pratap%20Singh&textBg=false&fontAlign=49&animation=fadeIn&section=header)
+![header](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Uday%20Dixit&animation=blink)
 
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Ujjawalps&label=Profile%20views&color=0e75b6&style=flat" alt="Ujjawalps" />
+  <img src="https://komarev.com/ghpvc/?username=dixituday31&label=Profile%20views&color=0e75b6&style=flat" alt="dixituday31" />
 </p>
 
 ---
@@ -13,24 +13,22 @@
 
 - 🎓 B.Tech in **Computer Science (AI & ML)** at NIET, Greater Noida  
 - 🐍 Skilled in **Python, Java, and Data Structures & Algorithms**  
-- 🌐 Working with the **MERN stack** and exploring cloud deployment  
-- ⚡ Solved **150+ coding problems** on LeetCode and GFG  
-- ♟️ Love to play chess (*not a good player)  
+- 🌐 Working with the **Data Analytics and Machine Learning (ML)** and exploring cloud deployment  
+- ⚡ Solved **150+ coding problems** on LeetCode and GFG
 
 
 
 ### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
 
 ```javascript
-const Ujjawal = {
+const Uday = {
   pronouns: "He" | "Him",
   languages: ["Python", "Java", "JavaScript", "HTML", "CSS"],
   frontend: ["React.js", "Tailwind CSS", "Bootstrap"],
   backend: ["Node.js", "Express.js", "Django"],
   database: ["MongoDB", "MySQL", "Firebase", "Supabase"],
-  tools: ["GitHub", "VS Code", "GCP", "Netlify", "Vercel", "Jupyter"],
-  coursework: ["DSA", "OS", "DBMS", "Computer Networks", "Machine Learning"],
-  funFact: "I play chess... and yes, I still lose to bugs more than opponents."
+  tools: ["GitHub", "VS Code", "GCP", "Power BI", "Tableau", "Jupyter"],
+  coursework: ["DSA", "OS", "DBMS", "Computer Networks", "Machine Learning"]"
 }
 ```
 ---
@@ -85,10 +83,10 @@ const Ujjawal = {
 ## ⚙️ &nbsp;GitHub Analytics  
 
 <p align="center">
-<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Ujjawalps&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Ujjawalps&layout=compact&langs_count=8&theme=algolia"/>
+<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=dixituday31&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dixituday31&layout=compact&langs_count=8&theme=algolia"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ujjawalps&theme=algolia" alt="GitHub Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dixituday31&theme=algolia" alt="GitHub Streak"/>
 </p>
